@@ -1,0 +1,6 @@
+{
+  "commands": [
+    {"command": "explode.create", "params": {"name": "Portfolio exploded view", "scale": 0.55}},
+    {"command": "explode.show", "params": {"view": "Portfolio exploded view"}}
+  ]
+}
